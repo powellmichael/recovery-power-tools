@@ -40,7 +40,7 @@ enum HelpContent {
         ]),
         HelpTopic(id: "recover", title: "Recover Files", systemImage: "arrow.uturn.backward.circle", sections: [
             HelpSection(heading: "1. Choose a source", paragraphs: [
-                "Connect the drive or card and choose it from the list. You can also choose a folder, or a drive image made with Copy a Drive.",
+                "Connect the drive or card, select its volume, then click Continue to scan setup. You can also open a folder or a disk image made with Copy a Drive.",
                 "Drives formatted as ExFAT, FAT32 or NTFS are fully supported: deleted files can come back with their original names and dates. On other formats, including APFS, files are found by their contents only and have no names.",
             ]),
             HelpSection(heading: "2. Set up the scan", bullets: [
